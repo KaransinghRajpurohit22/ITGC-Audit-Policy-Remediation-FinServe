@@ -21,4 +21,3 @@ I modeled a mid-sized FinTech organization, **FinServe Solutions**, preparing fo
 * [`CSET Summary ITGC.pdf`](<./CSET Summary ITGC.pdf>) – Baseline CIS Controls v8 (IG-1) assessment report generated from CISA CSET.
 * [`BI- ITGC Dashboard.pdf`](<./BI- ITGC Dashboard.pdf>) – 1-page Power BI executive report tracking compliance scores and SLA breaches.
 * [`ITGC & Access Control Policy.pdf`](<./ITGC & Access Control Policy.pdf>) – Final 2-page governance policy handed over to client leadership.
-* 
